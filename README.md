@@ -1,16 +1,4 @@
-# gym_management
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+مشروع ختام مادة ال Mobile Application Programming (MAP)  في جامعتي الجامعة العربية الدولية الخاصة AIU
+حيث تم تطوير نظام ادارة نادي رياضي بلكامل مع ادارة كاملة للمتدربين واشتراكاتهم وتسجيل دخولهم وخروجهم من النادي ورؤية المستخدمين الذين انتهى اشتراكهم لهذا الشهر ليقومو بلتجديد مع اضافة خطة تدريب خاصة بكل مستخدم 
+ومتابعته وفصل المستخدين الى 3 صلاحيات  Admin  Reception coach كمستخدمين اساسيين في النظام يراقبون المتدربين في النادي ويتابعون صحتهم واشتراكاتهم وتطورهم 
+تم الاعتماد في تطوير البرنامج على flutter مع SQLite واكتساب خبرة واسعة في ال SQLite وكيفية عمله مع ال Flutter 
